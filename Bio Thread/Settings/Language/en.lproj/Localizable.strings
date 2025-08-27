@@ -1,0 +1,29 @@
+"Live Data" = "Live Data";
+"AI Chat" = "AI Chat";
+"Doctor Chat" = "Doctor Chat";
+"Settings" = "Settings";
+"Language" = "Language";
+"Dark Mode" = "Dark Mode";
+
+"unit_temperature_celsius" = "℃";
+"unit_temperature_fahrenheit" = "℉";
+"unit_glucose_mgdl" = "mg/dL";
+"unit_glucose_mmoll" = "mmol/L";
+"unit_weight_kg" = "kg";
+"unit_weight_lb" = "lb";
+"unit_height_cm" = "cm";
+"unit_height_ftin" = "ft/in";
+"unit_distance_km" = "km";
+"unit_distance_miles" = "mi";
+
+"live_data" = "Live Data";
+"heart_rate" = "Heart Rate";
+"temperature" = "Temperature";
+"glucose" = "Glucose";
+"bio_impedance" = "Bio-Impedance";
+"activity_level" = "Activity Level";
+"blood_pressure" = "Blood Pressure";
+"ai_chat" = "AI Chat";
+"doctor_chat" = "Doctor Chat";
+"settings" = "Settings";
+

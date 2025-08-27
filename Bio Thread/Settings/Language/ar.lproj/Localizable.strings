@@ -1,0 +1,29 @@
+"Live Data" = "البيانات الحية";
+"AI Chat" = "محادثة الذكاء الاصطناعي";
+"Doctor Chat" = "محادثة الطبيب";
+"Settings" = "الإعدادات";
+"Language" = "اللغة";
+"Dark Mode" = "الوضع الليلي";
+
+"unit_temperature_celsius" = "°م";
+"unit_temperature_fahrenheit" = "°ف";
+"unit_glucose_mgdl" = "ملغم/دل";
+"unit_glucose_mmoll" = "مليمول/لتر";
+
+"unit_weight_kg" = "كجم";
+"unit_weight_lb" = "رطل";
+"unit_height_cm" = "سم";
+"unit_height_ftin" = "قدم/بوصة";
+"unit_distance_km" = "كم";
+"unit_distance_miles" = "ميل";
+
+"live_data" = "البيانات الحية";
+"heart_rate" = "معدل ضربات القلب";
+"temperature" = "درجة الحرارة";
+"glucose" = "الجلوكوز";
+"bio_impedance" = "المقاومة الحيوية";
+"activity_level" = "مستوى النشاط";
+"blood_pressure" = "ضغط الدم";
+"ai_chat" = "محادثة الذكاء الاصطناعي";
+"doctor_chat" = "محادثة الطبيب";
+"settings" = "الإعدادات";
